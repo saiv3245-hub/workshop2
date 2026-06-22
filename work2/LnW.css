@@ -1,0 +1,120 @@
+body{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color:cyan;
+}
+
+#home{
+    background-color: rgb(108, 81, 9);
+    margin-left: -10px;
+    margin-right: -10px;
+    height: 230px;
+}
+
+.PROFILE_name{
+    background-color: mediumaquamarine;
+    width: 300px;
+    margin-left: 20px;
+    float: left;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding-left: 20px;
+    color: black;
+}
+
+.contact_info{
+    font-size: 15px;
+    font-style: italic;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.contact_info img{
+    width: 25px;
+}
+
+.topdiv{
+    float: right;
+    padding-right: 20px;
+}
+
+.topmenu{
+    color: rgb(34, 152, 255);
+    font-size: 20px;
+    margin: 5px;
+}
+.Profile-img{
+    width: 300px;
+}
+
+#about-me{
+    display: flex;
+}
+
+#about-me h1{
+    font-size: 65px;
+    color: aqua;
+}
+
+#about-me p{
+    color: blueviolet;
+    font-size: 20px;
+    padding-right: 20px;
+    text-align: justify;
+}
+
+h2{
+    font-size: 40px;
+    color: rgb(92, 151, 33);
+    margin-left: 20px;
+}
+
+.all_skill{
+    display: flex;
+}
+
+.skill{
+    border: 1px solid gray;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0.2px 5px red;
+}
+
+.skill img{
+    height: 200px;
+}
+
+#projects-container{
+    margin-left: 50px;
+}
+
+#projects-container hr{
+    width: 90%;
+    border: 2px solid lavender;
+}
+
+.projects-card li{
+    color: brown;
+}
+
+#all_recommendations{
+    display: flex;
+    margin: 20px;
+}
+
+.rac{
+     margin: 20px;
+     border: 1px solid plum;
+     padding: 10px;
+     border-radius: 8px;
+     font-style: italic;
+     flex: 1;
+}
+
+.rac span{
+    color: blue;
+    font-size: 20px;
+}
